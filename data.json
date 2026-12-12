@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "flint": {
   "name": "Flint Academy",
   "addr": "801 E I-20, Grand Prairie, TX 75052",
@@ -28,7 +28,7 @@
    "miles": 9.1,
    "drive": 20,
    "openHouse": "",
-   "dom": 184,
+   "dom": 185,
    "status": "Active",
    "url": "https://www.redfin.com/TX/Mansfield/1525-Inverness-Rd-76063/home/32290852",
    "lat": 32.5938244,
@@ -169,7 +169,7 @@
      "url": "https://www.realtor.com/realestateandhomes-detail/1525-Inverness-Rd_Mansfield_TX_76063_M78616-65604"
     }
    ],
-   "statusChecked": "2026-12-11T07:20:00-06:00",
+   "statusChecked": "2026-12-12T07:20:00-06:00",
    "listingStatus": "Active",
    "financingChecked": "2026-11-17T20:45:35-06:00",
    "financingSource": "https://www.realtor.com/realestateandhomes-detail/1525-Inverness-Rd_Mansfield_TX_76063_M78616-65604",
@@ -191,7 +191,7 @@
    "miles": 9.6,
    "drive": 20,
    "openHouse": "",
-   "dom": 86,
+   "dom": 87,
    "status": "Active",
    "url": "https://www.redfin.com/TX/Mansfield/1005-Saint-Andrews-Dr-76063/home/32419600",
    "lat": 32.5812537,
@@ -332,7 +332,7 @@
      "url": "https://www.realtor.com/realestateandhomes-detail/1005-Saint-Andrews-Dr_Mansfield_TX_76063_M89340-10769"
     }
    ],
-   "statusChecked": "2026-12-11T07:20:00-06:00",
+   "statusChecked": "2026-12-12T07:20:00-06:00",
    "listingStatus": "Active",
    "financingChecked": "2026-11-17T20:45:47-06:00",
    "financingSource": "https://www.realtor.com/realestateandhomes-detail/1005-Saint-Andrews-Dr_Mansfield_TX_76063_M89340-10769",
@@ -354,7 +354,7 @@
    "miles": 10.1,
    "drive": 22,
    "openHouse": "",
-   "dom": 24,
+   "dom": 25,
    "status": "Active",
    "url": "https://www.redfin.com/TX/Mansfield/7-Kim-Ct-76063/home/32350992",
    "lat": 32.6081758,
@@ -500,7 +500,7 @@
      "url": "https://www.realtor.com/realestateandhomes-detail/7-Kim-Ct_Mansfield_TX_76063_M78523-75012"
     }
    ],
-   "statusChecked": "2026-12-11T07:20:00-06:00",
+   "statusChecked": "2026-12-12T07:20:00-06:00",
    "listingStatus": "Active",
    "financingChecked": "2026-11-17T20:45:53-06:00",
    "financingSource": "https://www.realtor.com/realestateandhomes-detail/7-Kim-Ct_Mansfield_TX_76063_M78523-75012",
@@ -522,7 +522,7 @@
    "miles": 9.8,
    "drive": 23,
    "openHouse": "",
-   "dom": 114,
+   "dom": 115,
    "status": "Active",
    "url": "https://www.redfin.com/TX/Mansfield/1123-Shady-Oak-Trl-76063/home/32351125",
    "lat": 32.6080652,
@@ -663,7 +663,7 @@
      "url": "https://www.realtor.com/realestateandhomes-detail/1123-Shady-Oak-Trl_Mansfield_TX_76063_M85486-10060"
     }
    ],
-   "statusChecked": "2026-12-11T07:20:00-06:00",
+   "statusChecked": "2026-12-12T07:20:00-06:00",
    "listingStatus": "Active",
    "financingChecked": "2026-11-17T20:45:59-06:00",
    "financingSource": "https://www.realtor.com/realestateandhomes-detail/1123-Shady-Oak-Trl_Mansfield_TX_76063_M85486-10060",
@@ -685,7 +685,7 @@
    "miles": 4.8,
    "drive": 12,
    "openHouse": "",
-   "dom": 1,
+   "dom": 2,
    "status": "Active",
    "url": "https://www.redfin.com/TX/Grand-Prairie/5911-Silver-Sage-Ln-75052/home/30971120",
    "lat": 32.6295455,
@@ -712,12 +712,12 @@
    "financingNote": "",
    "financingChecked": "2026-12-11T07:20:00-06:00",
    "financingSource": "https://www.integerealty.com/listing/21451789-5911-silver-sage-lane-grand-prairie-texas-75052-8748/",
-   "note": "Stories not stated in the listing sources read (unverified). Listed 2026-12-10.",
+   "note": "Stories not stated in any source read (Redfin CSV, Realtor search card, Zillow page, MLS IDX mirror) - still unverified 2026-12-12. Listed 2026-12-10. Remarks say 4 bedrooms/pool but MLS fields say 3 bd, no pool.",
    "crime": {
     "violent": null,
     "property": null
    },
-   "isNew": true,
+   "isNew": false,
    "prevPrice": null,
    "redfinUrl": "https://www.redfin.com/TX/Grand-Prairie/5911-Silver-Sage-Ln-75052/home/30971120",
    "mls": "21451789",
@@ -837,10 +837,10 @@
      "site": "Realtor.com",
      "status": "Active",
      "url": "https://www.realtor.com/realestateandhomes-search/75052/price-350000-380000/type-single-family-home",
-     "detail": "Realtor.com zip search results show \"House for sale\" for this address (detail page URL not resolvable)"
+     "detail": "Realtor.com zip search results list this address at $369,900 with no Pending label (detail page URL not resolvable); IDX mirror integerealty.com shows MLS Status Active"
     }
    ],
-   "statusChecked": "2026-12-11T07:20:00-06:00",
+   "statusChecked": "2026-12-12T07:20:00-06:00",
    "listingStatus": "Active",
    "rank": 5
   },
@@ -858,7 +858,7 @@
    "miles": 8.9,
    "drive": 19,
    "openHouse": "December-12-2026 11:00 AM – December-12-2026 02:00 PM",
-   "dom": 52,
+   "dom": 53,
    "status": "Active",
    "url": "https://www.redfin.com/TX/Mansfield/1415-Fairhaven-Dr-76063/home/32378064",
    "lat": 32.5893832,
@@ -1004,7 +1004,7 @@
      "url": "https://www.realtor.com/realestateandhomes-detail/1415-Fairhaven-Dr_Mansfield_TX_76063_M83683-25135"
     }
    ],
-   "statusChecked": "2026-12-11T07:20:00-06:00",
+   "statusChecked": "2026-12-12T07:20:00-06:00",
    "listingStatus": "Active",
    "financingChecked": "2026-11-17T20:46:05-06:00",
    "financingSource": "https://www.realtor.com/realestateandhomes-detail/1415-Fairhaven-Dr_Mansfield_TX_76063_M83683-25135",
@@ -1026,7 +1026,7 @@
    "miles": 9.8,
    "drive": 21,
    "openHouse": "",
-   "dom": 29,
+   "dom": 30,
    "status": "Active",
    "url": "https://www.redfin.com/TX/Mansfield/1426-Holley-Creek-Ln-76063/home/32379981",
    "lat": 32.5933769,
@@ -1167,7 +1167,7 @@
      "url": "https://www.realtor.com/realestateandhomes-detail/1426-Holley-Creek-Ln_Mansfield_TX_76063_M80696-87244"
     }
    ],
-   "statusChecked": "2026-12-11T07:20:00-06:00",
+   "statusChecked": "2026-12-12T07:20:00-06:00",
    "listingStatus": "Active",
    "financingChecked": "2026-11-17T20:46:11-06:00",
    "financingSource": "https://www.realtor.com/realestateandhomes-detail/1426-Holley-Creek-Ln_Mansfield_TX_76063_M80696-87244",
@@ -1189,7 +1189,7 @@
    "miles": 9.6,
    "drive": 20,
    "openHouse": "",
-   "dom": 106,
+   "dom": 107,
    "status": "Active",
    "url": "https://www.redfin.com/TX/Mansfield/2420-Bent-Trl-76063/home/30986567",
    "lat": 32.5998141,
@@ -1330,7 +1330,7 @@
      "url": "https://www.realtor.com/realestateandhomes-detail/2420-Bent-Trl_Mansfield_TX_76063_M72813-53499"
     }
    ],
-   "statusChecked": "2026-12-11T07:20:00-06:00",
+   "statusChecked": "2026-12-12T07:20:00-06:00",
    "listingStatus": "Active",
    "financingChecked": "2026-11-17T20:46:17-06:00",
    "financingSource": "https://www.realtor.com/realestateandhomes-detail/2420-Bent-Trl_Mansfield_TX_76063_M72813-53499",
@@ -1352,7 +1352,7 @@
    "miles": 10.9,
    "drive": 23,
    "openHouse": "",
-   "dom": 77,
+   "dom": 78,
    "status": "Active",
    "url": "https://www.zillow.com/homedetails/607-Biscayne-Dr-Mansfield-TX-76063/58525051_zpid/",
    "lat": 32.5721225,
@@ -1377,7 +1377,7 @@
    "schoolAvg": 6.3,
    "financing": "assumable",
    "financingNote": "Qualifying veterans have the opportunity to assume the existing low-interest VA loan, subject to lender approval. Preferred interest rate available if buyer uses the preferred lender. Seller to cover loan origination when using preferred lender, inquire for current rates.",
-   "note": "",
+   "note": " | 2026-12-12: Realtor.com page also shows a separate rental listing ($2,750, listed 2026-11-30) for this address; sale listing still Active.",
    "crime": {
     "violent": 106,
     "property": 1191
@@ -1493,7 +1493,7 @@
      "url": "https://www.realtor.com/realestateandhomes-detail/607-Biscayne-Dr_Mansfield_TX_76063_M87853-18589"
     }
    ],
-   "statusChecked": "2026-12-11T07:20:00-06:00",
+   "statusChecked": "2026-12-12T07:20:00-06:00",
    "listingStatus": "Active",
    "financingChecked": "2026-11-17T20:46:24-06:00",
    "financingSource": "https://www.realtor.com/realestateandhomes-detail/607-Biscayne-Dr_Mansfield_TX_76063_M87853-18589",
@@ -1515,7 +1515,7 @@
    "miles": 11.8,
    "drive": 20,
    "openHouse": "",
-   "dom": 84,
+   "dom": 85,
    "status": "Active",
    "url": "https://www.redfin.com/TX/Arlington/5816-Gatewood-Dr-76016/home/31372052",
    "lat": 32.6995318,
@@ -1665,7 +1665,7 @@
      "url": "https://www.realtor.com/realestateandhomes-detail/5816-Gatewood-Dr_Arlington_TX_76016_M74717-36823"
     }
    ],
-   "statusChecked": "2026-12-11T07:20:00-06:00",
+   "statusChecked": "2026-12-12T07:20:00-06:00",
    "listingStatus": "Active",
    "financingChecked": "2026-11-17T20:46:36-06:00",
    "financingSource": "https://www.realtor.com/realestateandhomes-detail/5816-Gatewood-Dr_Arlington_TX_76016_M74717-36823",
@@ -1687,7 +1687,7 @@
    "miles": 6.3,
    "drive": 17,
    "openHouse": "",
-   "dom": 67,
+   "dom": 68,
    "status": "Active",
    "url": "https://www.redfin.com/TX/Grand-Prairie/2808-N-Camino-Lagos-75054/home/31079607",
    "lat": 32.59302,
@@ -1837,7 +1837,7 @@
      "url": "https://www.realtor.com/realestateandhomes-detail/2808-N-Camino-Lagos_Grand-Prairie_TX_75054_M83093-87350"
     }
    ],
-   "statusChecked": "2026-12-11T07:20:00-06:00",
+   "statusChecked": "2026-12-12T07:20:00-06:00",
    "listingStatus": "Active",
    "financingChecked": "2026-11-17T20:46:48-06:00",
    "financingSource": "https://www.realtor.com/realestateandhomes-detail/2808-N-Camino-Lagos_Grand-Prairie_TX_75054_M83093-87350",
@@ -1859,7 +1859,7 @@
    "miles": 10.5,
    "drive": 15,
    "openHouse": "",
-   "dom": 303,
+   "dom": 304,
    "status": "Active",
    "url": "https://www.redfin.com/TX/Arlington/4303-Solitude-Ct-76017/home/32391407",
    "lat": 32.670411,
@@ -2009,7 +2009,7 @@
      "url": "https://www.realtor.com/realestateandhomes-detail/4303-Solitude-Ct_Arlington_TX_76017_M80075-11725"
     }
    ],
-   "statusChecked": "2026-12-11T07:20:00-06:00",
+   "statusChecked": "2026-12-12T07:20:00-06:00",
    "listingStatus": "Active",
    "financingChecked": "2026-11-17T20:46:54-06:00",
    "financingSource": "https://www.realtor.com/realestateandhomes-detail/4303-Solitude-Ct_Arlington_TX_76017_M80075-11725",
@@ -2031,7 +2031,7 @@
    "miles": 11.9,
    "drive": 20,
    "openHouse": "",
-   "dom": 15,
+   "dom": 16,
    "status": "Active",
    "url": "https://www.redfin.com/TX/Arlington/5901-Earle-St-76016/home/31723117",
    "lat": 32.7024106,
@@ -2180,7 +2180,7 @@
      "url": "https://www.realtor.com/realestateandhomes-detail/5901-Earle-St_Arlington_TX_76016_M81852-81826"
     }
    ],
-   "statusChecked": "2026-12-11T07:20:00-06:00",
+   "statusChecked": "2026-12-12T07:20:00-06:00",
    "listingStatus": "Active",
    "rank": 13,
    "financingChecked": "2026-11-27T07:11:03-06:00",
@@ -4344,6 +4344,175 @@
    "photoChecked": "2026-11-18T20:45:29-06:00",
    "removedOn": "2026-12-08",
    "removedReason": "Off market — verified on Redfin: Off market (Not in Redfin active, pending/contingent, or sold-in-last-60/365-days results) + Realtor.com: Off market 2026-12-08"
+  },
+  {
+   "id": "32481373",
+   "street": "5 Scramble Ct",
+   "city": "Mansfield",
+   "zip": "76063",
+   "price": 475000,
+   "beds": 4,
+   "baths": 2.5,
+   "sqft": 3493,
+   "lot": 0.25,
+   "story": "Multi",
+   "miles": 9.1,
+   "drive": 18,
+   "openHouse": "",
+   "dom": 235,
+   "status": "Sold",
+   "url": "https://www.redfin.com/TX/Mansfield/5-Scramble-Ct-76063/home/32481373",
+   "lat": 32.5576689,
+   "lng": -97.0743263,
+   "schools": [
+    {
+     "name": "Elizabeth Smith Elementary School",
+     "grades": "Elementary",
+     "rating": 7
+    },
+    {
+     "name": "Danny Jones Middle School",
+     "grades": "Middle",
+     "rating": 9
+    },
+    {
+     "name": "Mansfield Lake Ridge High School",
+     "grades": "High",
+     "rating": 8
+    }
+   ],
+   "schoolAvg": 8.0,
+   "financing": "none",
+   "financingNote": "",
+   "note": "",
+   "crime": {
+    "violent": 106,
+    "property": 1191
+   },
+   "isNew": false,
+   "prevPrice": 505000,
+   "redfinUrl": "https://www.redfin.com/TX/Mansfield/5-Scramble-Ct-76063/home/32481373",
+   "mls": "21214241",
+   "crimeBasis": "city",
+   "crimeLocal": {
+    "covered": false,
+    "source": "no point data",
+    "note": "Mansfield has no open point-level crime data; city FBI rate vs Texas average used."
+   },
+   "crimePass": true,
+   "schoolsSource": "MLS assigned school names (Realtor.com) x GreatSchools ratings",
+   "commute": {
+    "southlake": 42,
+    "lasColinas": 38,
+    "galleria": 46
+   },
+   "weeklyDrive": {
+    "schoolMin": 140,
+    "workMin": 210,
+    "totalMin": 350,
+    "ifGalleriaWorkMin": 232,
+    "note": "Free-flow OSRM minutes, no traffic. School 4x/wk round trip; work 2.5x/wk round trip using the longer of Southlake/Las Colinas. Informational only."
+   },
+   "commuteNote": "Free-flow driving minutes (OSRM, no rush-hour traffic) to Southlake Town Square, Las Colinas Urban Center, Galleria Dallas.",
+   "area": {
+    "name": "Mansfield Natl Sec A & B (Mansfield 76063)",
+    "improving": false,
+    "note": "Not in the approved improving-area list."
+   },
+   "afterSchool": {
+    "counts": {
+     "library": 1,
+     "recCenter": 1,
+     "ymca": 1,
+     "swim": 1,
+     "park": 7,
+     "sportsFields": 1,
+     "music": 1,
+     "martialArts": 2,
+     "dance": 0,
+     "stem": 0,
+     "tutoring": 1
+    },
+    "nearest": [
+     {
+      "name": "Mansfield Sports Complex",
+      "category": "park",
+      "miles": 0.8
+     },
+     {
+      "name": "Mathnasium of Mansfield",
+      "category": "tutoring",
+      "miles": 1.4
+     },
+     {
+      "name": "Mansfield YMCA",
+      "category": "ymca",
+      "miles": 1.7
+     },
+     {
+      "name": "Heritage Towne Community Pool",
+      "category": "swim",
+      "miles": 2.4
+     },
+     {
+      "name": "Pinaroc Taekwondo",
+      "category": "martialArts",
+      "miles": 2.6
+     }
+    ],
+    "score": 6.4,
+    "groupCredit": {
+     "library": 0.75,
+     "recCenter": 0.75,
+     "ymcaSwim": 0.75,
+     "parksFields": 1,
+     "music": 0.75,
+     "martialArts": 0.75,
+     "dance": 0,
+     "stem": 0,
+     "tutoring": 1
+    },
+    "radiusMiles": 3,
+    "source": "OpenStreetMap via Nominatim viewbox searches (straight-line miles; Overpass API unreachable on 2026-11-10) plus web-searched Mansfield providers geocoded with Nominatim",
+    "caveat": "Private classes are thinly mapped in OSM, so counts are a lower bound (Mansfield has extra web-sourced providers, other cities are OSM-only); verify finalists on Google Maps."
+   },
+   "afterSchoolScore": 6.4,
+   "matchScore": 60.8,
+   "matchParts": {
+    "afterSchool": 16.0,
+    "schoolAvg": 16.0,
+    "crime": 10.4,
+    "improvingArea": 0.0,
+    "value": 13.2,
+    "schoolDrive": 5.2,
+    "singleStoryBonus": 0.0
+   },
+   "rank": 6,
+   "removedOn": "2026-12-12",
+   "statusSources": [
+    {
+     "site": "Redfin",
+     "status": "Sold",
+     "url": "https://www.redfin.com/TX/Mansfield/5-Scramble-Ct-76063/home/32481373",
+     "detail": "Sold December-11-2026"
+    },
+    {
+     "site": "Realtor.com",
+     "status": "Sold",
+     "url": "https://www.realtor.com/realestateandhomes-detail/5-Scramble-Ct_Mansfield_TX_76063_M70865-39228",
+     "detail": "Sold 2026-12-11"
+    }
+   ],
+   "statusChecked": "2026-12-12T07:20:00-06:00",
+   "listingStatus": "Sold",
+   "statusDetail": "Sold December-11-2026",
+   "pendingSince": "2026-11-17",
+   "financingChecked": "2026-11-17T20:47:12-06:00",
+   "financingSource": "https://www.realtor.com/realestateandhomes-detail/5-Scramble-Ct_Mansfield_TX_76063_M70865-39228",
+   "photo": "https://ap.rdcpix.com/d94e4ecd8f4ab58ecdaa72ec46571b9fl-m2926868674xd.jpg",
+   "photoSource": "https://www.realtor.com/realestateandhomes-detail/5-Scramble-Ct_Mansfield_TX_76063_M70865-39228",
+   "photoChecked": "2026-11-18T20:45:29-06:00",
+   "removedReason": "Sold — verified on Redfin: Sold (Sold December-11-2026) + Realtor.com: Sold (Sold 2026-12-11) 2026-12-12"
   }
  ],
  "commuteTargets": {
@@ -4531,10 +4700,11 @@
     {
      "site": "Realtor.com",
      "status": "unreachable",
-     "url": "https://www.realtor.com/realestateandhomes-detail/5205-Shelter-Point-Ct_Mansfield_TX_76063_M85271-52885"
+     "url": "https://www.realtor.com/realestateandhomes-detail/5205-Shelter-Point-Ct_Mansfield_TX_76063_M85271-52885",
+     "detail": "page read via web fetch: no status banner shown, price $495,000"
     }
    ],
-   "statusChecked": "2026-12-11T07:20:00-06:00",
+   "statusChecked": "2026-12-12T07:20:00-06:00",
    "listingStatus": "Pending",
    "financingChecked": "2026-11-17T20:46:59-06:00",
    "financingSource": "https://www.realtor.com/realestateandhomes-detail/5205-Shelter-Point-Ct_Mansfield_TX_76063_M85271-52885",
@@ -4695,11 +4865,10 @@
     {
      "site": "Realtor.com",
      "status": "Pending",
-     "url": "https://www.realtor.com/realestateandhomes-detail/3403-Willow-Brook-Dr_Mansfield_TX_76063_M85586-42606",
-     "detail": "is_pending=true"
+     "url": "https://www.realtor.com/realestateandhomes-detail/3403-Willow-Brook-Dr_Mansfield_TX_76063_M85586-42606"
     }
    ],
-   "statusChecked": "2026-12-11T07:20:00-06:00",
+   "statusChecked": "2026-12-12T07:20:00-06:00",
    "listingStatus": "Pending",
    "financingChecked": "2026-11-17T20:46:29-06:00",
    "financingSource": "https://www.realtor.com/realestateandhomes-detail/3403-Willow-Brook-Dr_Mansfield_TX_76063_M85586-42606",
@@ -4707,177 +4876,10 @@
    "photoSource": "https://www.realtor.com/realestateandhomes-detail/3403-Willow-Brook-Dr_Mansfield_TX_76063_M85586-42606",
    "photoChecked": "2026-11-18T20:45:27-06:00",
    "statusDetail": "Redfin: Pending; Realtor.com: Pending"
-  },
-  {
-   "id": "32481373",
-   "street": "5 Scramble Ct",
-   "city": "Mansfield",
-   "zip": "76063",
-   "price": 475000,
-   "beds": 4,
-   "baths": 2.5,
-   "sqft": 3493,
-   "lot": 0.25,
-   "story": "Multi",
-   "miles": 9.1,
-   "drive": 18,
-   "openHouse": "",
-   "dom": 235,
-   "status": "Pending",
-   "url": "https://www.redfin.com/TX/Mansfield/5-Scramble-Ct-76063/home/32481373",
-   "lat": 32.5576689,
-   "lng": -97.0743263,
-   "schools": [
-    {
-     "name": "Elizabeth Smith Elementary School",
-     "grades": "Elementary",
-     "rating": 7
-    },
-    {
-     "name": "Danny Jones Middle School",
-     "grades": "Middle",
-     "rating": 9
-    },
-    {
-     "name": "Mansfield Lake Ridge High School",
-     "grades": "High",
-     "rating": 8
-    }
-   ],
-   "schoolAvg": 8.0,
-   "financing": "none",
-   "financingNote": "",
-   "note": "",
-   "crime": {
-    "violent": 106,
-    "property": 1191
-   },
-   "isNew": false,
-   "prevPrice": 505000,
-   "redfinUrl": "https://www.redfin.com/TX/Mansfield/5-Scramble-Ct-76063/home/32481373",
-   "mls": "21214241",
-   "crimeBasis": "city",
-   "crimeLocal": {
-    "covered": false,
-    "source": "no point data",
-    "note": "Mansfield has no open point-level crime data; city FBI rate vs Texas average used."
-   },
-   "crimePass": true,
-   "schoolsSource": "MLS assigned school names (Realtor.com) x GreatSchools ratings",
-   "commute": {
-    "southlake": 42,
-    "lasColinas": 38,
-    "galleria": 46
-   },
-   "weeklyDrive": {
-    "schoolMin": 140,
-    "workMin": 210,
-    "totalMin": 350,
-    "ifGalleriaWorkMin": 232,
-    "note": "Free-flow OSRM minutes, no traffic. School 4x/wk round trip; work 2.5x/wk round trip using the longer of Southlake/Las Colinas. Informational only."
-   },
-   "commuteNote": "Free-flow driving minutes (OSRM, no rush-hour traffic) to Southlake Town Square, Las Colinas Urban Center, Galleria Dallas.",
-   "area": {
-    "name": "Mansfield Natl Sec A & B (Mansfield 76063)",
-    "improving": false,
-    "note": "Not in the approved improving-area list."
-   },
-   "afterSchool": {
-    "counts": {
-     "library": 1,
-     "recCenter": 1,
-     "ymca": 1,
-     "swim": 1,
-     "park": 7,
-     "sportsFields": 1,
-     "music": 1,
-     "martialArts": 2,
-     "dance": 0,
-     "stem": 0,
-     "tutoring": 1
-    },
-    "nearest": [
-     {
-      "name": "Mansfield Sports Complex",
-      "category": "park",
-      "miles": 0.8
-     },
-     {
-      "name": "Mathnasium of Mansfield",
-      "category": "tutoring",
-      "miles": 1.4
-     },
-     {
-      "name": "Mansfield YMCA",
-      "category": "ymca",
-      "miles": 1.7
-     },
-     {
-      "name": "Heritage Towne Community Pool",
-      "category": "swim",
-      "miles": 2.4
-     },
-     {
-      "name": "Pinaroc Taekwondo",
-      "category": "martialArts",
-      "miles": 2.6
-     }
-    ],
-    "score": 6.4,
-    "groupCredit": {
-     "library": 0.75,
-     "recCenter": 0.75,
-     "ymcaSwim": 0.75,
-     "parksFields": 1,
-     "music": 0.75,
-     "martialArts": 0.75,
-     "dance": 0,
-     "stem": 0,
-     "tutoring": 1
-    },
-    "radiusMiles": 3,
-    "source": "OpenStreetMap via Nominatim viewbox searches (straight-line miles; Overpass API unreachable on 2026-11-10) plus web-searched Mansfield providers geocoded with Nominatim",
-    "caveat": "Private classes are thinly mapped in OSM, so counts are a lower bound (Mansfield has extra web-sourced providers, other cities are OSM-only); verify finalists on Google Maps."
-   },
-   "afterSchoolScore": 6.4,
-   "matchScore": 60.8,
-   "matchParts": {
-    "afterSchool": 16.0,
-    "schoolAvg": 16.0,
-    "crime": 10.4,
-    "improvingArea": 0.0,
-    "value": 13.2,
-    "schoolDrive": 5.2,
-    "singleStoryBonus": 0.0
-   },
-   "rank": 6,
-   "removedOn": "2026-11-17",
-   "statusSources": [
-    {
-     "site": "Redfin",
-     "status": "Pending",
-     "url": "https://www.redfin.com/TX/Mansfield/5-Scramble-Ct-76063/home/32481373"
-    },
-    {
-     "site": "Realtor.com",
-     "status": "Pending",
-     "url": "https://www.realtor.com/realestateandhomes-detail/5-Scramble-Ct_Mansfield_TX_76063_M70865-39228",
-     "detail": "is_pending=true"
-    }
-   ],
-   "statusChecked": "2026-12-11T07:20:00-06:00",
-   "listingStatus": "Pending",
-   "statusDetail": "Redfin: Pending; Realtor.com: Pending",
-   "pendingSince": "2026-11-17",
-   "financingChecked": "2026-11-17T20:47:12-06:00",
-   "financingSource": "https://www.realtor.com/realestateandhomes-detail/5-Scramble-Ct_Mansfield_TX_76063_M70865-39228",
-   "photo": "https://ap.rdcpix.com/d94e4ecd8f4ab58ecdaa72ec46571b9fl-m2926868674xd.jpg",
-   "photoSource": "https://www.realtor.com/realestateandhomes-detail/5-Scramble-Ct_Mansfield_TX_76063_M70865-39228",
-   "photoChecked": "2026-11-18T20:45:29-06:00"
   }
  ],
  "statusRule": "A home is listed as available only when at least two of Redfin, Zillow and Realtor.com read Active and none reads Pending, Contingent, Under contract or Sold. Any Pending/Contingent/Under-contract reading -> Pending. Sold or off-market on the sources -> Off market. Only one readable source or disagreement -> Needs check. Zillow blocks automated reads (captcha / no status text), so Redfin + Realtor.com are the two sources checked today.",
- "statusCheckedAt": "2026-12-11T07:20:00-06:00",
+ "statusCheckedAt": "2026-12-12T07:20:00-06:00",
  "passed": [
   "32433403"
  ],
